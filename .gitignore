@@ -1,0 +1,6 @@
+/data/
+/models/
+/runs/
+/nopush/
+
+*.ipynb
